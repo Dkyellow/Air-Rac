@@ -1,0 +1,21 @@
+{
+  "name": "AIR RAC — HVAC, Air Conditioning & Refrigeration",
+  "short_name": "AIR RAC",
+  "description": "International HVAC, air conditioning, refrigeration, and cold room engineering services operating in the United Kingdom and Zimbabwe.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101C2C",
+  "theme_color": "#1677D2",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# AIR RAC — Robots Configuration
+# Update the Sitemap URL to your live production domain before launch.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.airrac.example/sitemap.xml

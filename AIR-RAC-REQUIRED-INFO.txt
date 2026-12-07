@@ -1,0 +1,70 @@
+AIR RAC WEBSITE — REQUIRED INFORMATION TO FINALISE LAUNCH
+==========================================================
+Please fill in the details below so all placeholders can be replaced.
+
+1. DOMAIN & WEBSITE SETTINGS
+----------------------------
+- Live Domain URL (e.g. https://www.airrac.com):
+- Legal Registered Company Name (UK & Zimbabwe):
+- Company Registration / Tax Numbers (if to be shown):
+- Social Media URLs (LinkedIn, Facebook, Instagram — leave blank if none):
+
+2. UNITED KINGDOM DETAILS
+-------------------------
+- UK Office / Business Address:
+- UK Regions / Cities Covered (e.g. London, Midlands, Nationwide):
+- UK Telephone Number:
+- UK WhatsApp Number (with country code +44):
+- UK Enquiry Email (receives contact form submissions):
+- UK Accreditations / Certifications (e.g. F-Gas, REFCOM, SafeContractor — only list active ones):
+
+3. ZIMBABWE DETAILS
+-------------------
+- Zimbabwe Office / Business Address:
+- Zimbabwe Areas Covered (e.g. Harare only, Harare & Bulawayo, Nationwide):
+- Zimbabwe Telephone Number:
+- Zimbabwe WhatsApp Number (with country code +263):
+- Zimbabwe Enquiry Email (receives contact form submissions):
+- Zimbabwe Registrations / Certifications (only list active ones):
+
+4. GLOBAL / GENERAL CONTACT
+---------------------------
+- General / Global Enquiry Email (for enquiries@):
+- Data Protection / Privacy Contact Email:
+
+5. COMPANY PROFILE (ABOUT PAGE)
+-------------------------------
+- Founding Year / Short Company History (2-4 sentences):
+- Mission & Vision Statement (optional, 1-2 sentences each):
+- Key Team Members / Leadership Names & Roles (optional):
+
+6. CONFIRMED INDUSTRIES
+-----------------------
+Confirm which of these AIR RAC actively serves (remove any not offered):
+[ ] Residential Properties
+[ ] Commercial Buildings
+[ ] Industrial Facilities
+[ ] Retail Environments
+[ ] Hospitality
+[ ] Healthcare
+[ ] Warehousing & Cold Storage
+
+7. REAL PROJECTS (FOR PORTFOLIO — AT LEAST 3 TO 6)
+--------------------------------------------------
+For each completed project you want published, provide:
+- Project Title:
+- Country (UK or Zimbabwe) & City/Location:
+- Service Category:
+- Short Summary (2-3 sentences of work done):
+- Client Name (only if permitted to publish) & Project Photos:
+
+8. REAL COMPANY IMAGES (TO REPLACE PLACEHOLDERS)
+------------------------------------------------
+Provide your own photos for:
+- Global Hero & Facility Exterior (landscape)
+- UK Commercial / Plant Room (landscape)
+- Zimbabwe Commercial / Condenser Install (landscape)
+- Air Conditioning Interior
+- Refrigeration / Walk-In Cold Room
+- Ventilation / Industrial Ductwork
+- Engineer Servicing / Diagnostics
